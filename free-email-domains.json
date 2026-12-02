@@ -1,0 +1,1555 @@
+{
+  "source": "https://resolvary.com/free-email-domains/",
+  "updated": "2026-12-02",
+  "count": 258,
+  "domains": [
+    {
+      "domain": "126.com",
+      "provider": "NetEase",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "139.com",
+      "provider": "139 Mail (China Mobile)",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "163.com",
+      "provider": "NetEase",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "188.com",
+      "provider": "NetEase",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "189.cn",
+      "provider": "189 Mail (China Telecom)",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "21cn.com",
+      "provider": "21CN",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "a2000.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "abv.bg",
+      "provider": "ABV",
+      "region": "Bulgaria",
+      "kind": "webmail"
+    },
+    {
+      "domain": "aim.com",
+      "provider": "AOL Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "alice.it",
+      "provider": "Italian internet providers",
+      "region": "Italy",
+      "kind": "isp"
+    },
+    {
+      "domain": "aliceadsl.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "aliyun.com",
+      "provider": "Aliyun Mail",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "ameritech.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "aol.co.uk",
+      "provider": "AOL Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "aol.com",
+      "provider": "AOL Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "aol.de",
+      "provider": "AOL Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "arcor.de",
+      "provider": "German internet providers",
+      "region": "Germany",
+      "kind": "isp"
+    },
+    {
+      "domain": "att.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "au.com",
+      "provider": "Japanese mobile and internet providers",
+      "region": "Japan",
+      "kind": "isp"
+    },
+    {
+      "domain": "autorambler.ru",
+      "provider": "Rambler",
+      "region": "Russia",
+      "kind": "webmail"
+    },
+    {
+      "domain": "azet.sk",
+      "provider": "Azet",
+      "region": "Slovakia",
+      "kind": "webmail"
+    },
+    {
+      "domain": "bbox.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "bell.net",
+      "provider": "Canadian internet providers",
+      "region": "Canada",
+      "kind": "isp"
+    },
+    {
+      "domain": "bellaliant.net",
+      "provider": "Canadian internet providers",
+      "region": "Canada",
+      "kind": "isp"
+    },
+    {
+      "domain": "bellsouth.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "bigpond.com",
+      "provider": "Australian internet providers",
+      "region": "Australia",
+      "kind": "isp"
+    },
+    {
+      "domain": "bk.ru",
+      "provider": "Mail.ru",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "bluewin.ch",
+      "provider": "Swiss internet providers",
+      "region": "Switzerland",
+      "kind": "isp"
+    },
+    {
+      "domain": "blueyonder.co.uk",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "bol.com.br",
+      "provider": "UOL and BOL",
+      "region": "Brazil",
+      "kind": "webmail"
+    },
+    {
+      "domain": "brighthouse.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "btinternet.com",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "btopenworld.com",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "casema.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "cegetel.net",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "centrum.cz",
+      "provider": "Centrum",
+      "region": "Czech Republic",
+      "kind": "webmail"
+    },
+    {
+      "domain": "centurylink.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "charter.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "chello.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "citromail.hu",
+      "provider": "Freemail and Citromail",
+      "region": "Hungary",
+      "kind": "webmail"
+    },
+    {
+      "domain": "club-internet.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "cogeco.ca",
+      "provider": "Canadian internet providers",
+      "region": "Canada",
+      "kind": "isp"
+    },
+    {
+      "domain": "comcast.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "consultant.com",
+      "provider": "mail.com",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "cox.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "currently.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "daum.net",
+      "provider": "Daum and Kakao",
+      "region": "South Korea",
+      "kind": "webmail"
+    },
+    {
+      "domain": "docomo.ne.jp",
+      "provider": "Japanese mobile and internet providers",
+      "region": "Japan",
+      "kind": "isp"
+    },
+    {
+      "domain": "earthlink.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "eircom.net",
+      "provider": "Irish internet providers",
+      "region": "Ireland",
+      "kind": "isp"
+    },
+    {
+      "domain": "email.com",
+      "provider": "mail.com",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "email.cz",
+      "provider": "Seznam",
+      "region": "Czech Republic",
+      "kind": "webmail"
+    },
+    {
+      "domain": "embarqmail.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "engineer.com",
+      "provider": "mail.com",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "europe.com",
+      "provider": "mail.com",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "ezweb.ne.jp",
+      "provider": "Japanese mobile and internet providers",
+      "region": "Japan",
+      "kind": "isp"
+    },
+    {
+      "domain": "fastmail.com",
+      "provider": "Fastmail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "fastmail.fm",
+      "provider": "Fastmail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "flash.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "foxmail.com",
+      "provider": "QQ Mail (Tencent)",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "free.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "freemail.hu",
+      "provider": "Freemail and Citromail",
+      "region": "Hungary",
+      "kind": "webmail"
+    },
+    {
+      "domain": "freenet.de",
+      "provider": "freenet",
+      "region": "Germany",
+      "kind": "webmail"
+    },
+    {
+      "domain": "frontier.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "frontiernet.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "gmail.com",
+      "provider": "Gmail (Google)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "gmx.at",
+      "provider": "GMX",
+      "region": "Europe",
+      "kind": "webmail"
+    },
+    {
+      "domain": "gmx.ch",
+      "provider": "GMX",
+      "region": "Europe",
+      "kind": "webmail"
+    },
+    {
+      "domain": "gmx.co.uk",
+      "provider": "GMX",
+      "region": "Europe",
+      "kind": "webmail"
+    },
+    {
+      "domain": "gmx.com",
+      "provider": "GMX",
+      "region": "Europe",
+      "kind": "webmail"
+    },
+    {
+      "domain": "gmx.de",
+      "provider": "GMX",
+      "region": "Europe",
+      "kind": "webmail"
+    },
+    {
+      "domain": "gmx.fr",
+      "provider": "GMX",
+      "region": "Europe",
+      "kind": "webmail"
+    },
+    {
+      "domain": "gmx.net",
+      "provider": "GMX",
+      "region": "Europe",
+      "kind": "webmail"
+    },
+    {
+      "domain": "googlemail.com",
+      "provider": "Gmail (Google)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hanmail.net",
+      "provider": "Daum and Kakao",
+      "region": "South Korea",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hetnet.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "home.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "hotmail.be",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.ca",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.co.jp",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.co.uk",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.com",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.com.br",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.de",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.es",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.fr",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.it",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "hotmail.nl",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "icloud.com",
+      "provider": "iCloud Mail (Apple)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "iinet.net.au",
+      "provider": "Australian internet providers",
+      "region": "Australia",
+      "kind": "isp"
+    },
+    {
+      "domain": "inbox.lv",
+      "provider": "Inbox.lv",
+      "region": "Latvia",
+      "kind": "webmail"
+    },
+    {
+      "domain": "inbox.ru",
+      "provider": "Mail.ru",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "int.pl",
+      "provider": "Interia",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "interia.eu",
+      "provider": "Interia",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "interia.pl",
+      "provider": "Interia",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "internet.ru",
+      "provider": "Mail.ru",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "juno.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "kakao.com",
+      "provider": "Daum and Kakao",
+      "region": "South Korea",
+      "kind": "webmail"
+    },
+    {
+      "domain": "keemail.me",
+      "provider": "Tuta (Tutanota)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "kpnmail.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "laposte.net",
+      "provider": "La Poste",
+      "region": "France",
+      "kind": "webmail"
+    },
+    {
+      "domain": "lenta.ru",
+      "provider": "Rambler",
+      "region": "Russia",
+      "kind": "webmail"
+    },
+    {
+      "domain": "libero.it",
+      "provider": "Libero and Virgilio",
+      "region": "Italy",
+      "kind": "webmail"
+    },
+    {
+      "domain": "libertysurf.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "lineone.net",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "list.ru",
+      "provider": "Mail.ru",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "live.be",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "live.ca",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "live.co.uk",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "live.com",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "live.com.au",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "live.de",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "live.fr",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "live.it",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "live.nl",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "mac.com",
+      "provider": "iCloud Mail (Apple)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "mail.com",
+      "provider": "mail.com",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "mail.ru",
+      "provider": "Mail.ru",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "mailfence.com",
+      "provider": "Mailfence",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "me.com",
+      "provider": "iCloud Mail (Apple)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "mindspring.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "movistar.es",
+      "provider": "Spanish internet providers",
+      "region": "Spain",
+      "kind": "isp"
+    },
+    {
+      "domain": "msa.hinet.net",
+      "provider": "Taiwanese internet providers",
+      "region": "Taiwan",
+      "kind": "isp"
+    },
+    {
+      "domain": "msn.com",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "myrambler.ru",
+      "provider": "Rambler",
+      "region": "Russia",
+      "kind": "webmail"
+    },
+    {
+      "domain": "myself.com",
+      "provider": "mail.com",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "nate.com",
+      "provider": "Nate",
+      "region": "South Korea",
+      "kind": "webmail"
+    },
+    {
+      "domain": "naver.com",
+      "provider": "Naver",
+      "region": "South Korea",
+      "kind": "webmail"
+    },
+    {
+      "domain": "netzero.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "neuf.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "nifty.com",
+      "provider": "Japanese mobile and internet providers",
+      "region": "Japan",
+      "kind": "isp"
+    },
+    {
+      "domain": "noos.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "ntlworld.com",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "numericable.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "nvbell.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "o2.pl",
+      "provider": "WP and o2",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "onet.eu",
+      "provider": "Onet",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "onet.pl",
+      "provider": "Onet",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "online.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "op.pl",
+      "provider": "Onet",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "optimum.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "optonline.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "optusnet.com.au",
+      "provider": "Australian internet providers",
+      "region": "Australia",
+      "kind": "isp"
+    },
+    {
+      "domain": "orange.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "outlook.com",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "outlook.de",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "outlook.es",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "outlook.fr",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "outlook.it",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "outlook.jp",
+      "provider": "Outlook / Hotmail (Microsoft)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "pacbell.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "peoplepc.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "planet.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "pm.me",
+      "provider": "Proton Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "poczta.fm",
+      "provider": "Interia",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "poczta.onet.pl",
+      "provider": "Onet",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "post.com",
+      "provider": "mail.com",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "post.cz",
+      "provider": "Seznam",
+      "region": "Czech Republic",
+      "kind": "webmail"
+    },
+    {
+      "domain": "prodigy.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "proton.me",
+      "provider": "Proton Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "protonmail.ch",
+      "provider": "Proton Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "protonmail.com",
+      "provider": "Proton Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "qq.com",
+      "provider": "QQ Mail (Tencent)",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "quicknet.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "qwest.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "r0.ru",
+      "provider": "Rambler",
+      "region": "Russia",
+      "kind": "webmail"
+    },
+    {
+      "domain": "rambler.ru",
+      "provider": "Rambler",
+      "region": "Russia",
+      "kind": "webmail"
+    },
+    {
+      "domain": "rediffmail.com",
+      "provider": "Rediffmail",
+      "region": "India",
+      "kind": "webmail"
+    },
+    {
+      "domain": "ro.ru",
+      "provider": "Rambler",
+      "region": "Russia",
+      "kind": "webmail"
+    },
+    {
+      "domain": "roadrunner.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "rocketmail.com",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "rogers.com",
+      "provider": "Canadian internet providers",
+      "region": "Canada",
+      "kind": "isp"
+    },
+    {
+      "domain": "rr.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "sbcglobal.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "seznam.cz",
+      "provider": "Seznam",
+      "region": "Czech Republic",
+      "kind": "webmail"
+    },
+    {
+      "domain": "sfr.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "shaw.ca",
+      "provider": "Canadian internet providers",
+      "region": "Canada",
+      "kind": "isp"
+    },
+    {
+      "domain": "sina.cn",
+      "provider": "Sina and Sohu",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "sina.com",
+      "provider": "Sina and Sohu",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "sky.com",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "skynet.be",
+      "provider": "Belgian internet providers",
+      "region": "Belgium",
+      "kind": "isp"
+    },
+    {
+      "domain": "snet.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "softbank.ne.jp",
+      "provider": "Japanese mobile and internet providers",
+      "region": "Japan",
+      "kind": "isp"
+    },
+    {
+      "domain": "sohu.com",
+      "provider": "Sina and Sohu",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "suddenlink.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "swbell.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "sympatico.ca",
+      "provider": "Canadian internet providers",
+      "region": "Canada",
+      "kind": "isp"
+    },
+    {
+      "domain": "t-online.de",
+      "provider": "German internet providers",
+      "region": "Germany",
+      "kind": "isp"
+    },
+    {
+      "domain": "talk21.com",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "talktalk.net",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "telefonica.net",
+      "provider": "Spanish internet providers",
+      "region": "Spain",
+      "kind": "isp"
+    },
+    {
+      "domain": "telenet.be",
+      "provider": "Belgian internet providers",
+      "region": "Belgium",
+      "kind": "isp"
+    },
+    {
+      "domain": "telstra.com",
+      "provider": "Australian internet providers",
+      "region": "Australia",
+      "kind": "isp"
+    },
+    {
+      "domain": "telus.net",
+      "provider": "Canadian internet providers",
+      "region": "Canada",
+      "kind": "isp"
+    },
+    {
+      "domain": "telusplanet.net",
+      "provider": "Canadian internet providers",
+      "region": "Canada",
+      "kind": "isp"
+    },
+    {
+      "domain": "tin.it",
+      "provider": "Italian internet providers",
+      "region": "Italy",
+      "kind": "isp"
+    },
+    {
+      "domain": "tinyworld.co.uk",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "tiscali.co.uk",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "tiscali.it",
+      "provider": "Italian internet providers",
+      "region": "Italy",
+      "kind": "isp"
+    },
+    {
+      "domain": "tom.com",
+      "provider": "TOM Mail",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "tpg.com.au",
+      "provider": "Australian internet providers",
+      "region": "Australia",
+      "kind": "isp"
+    },
+    {
+      "domain": "tuta.com",
+      "provider": "Tuta (Tutanota)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "tuta.io",
+      "provider": "Tuta (Tutanota)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "tutamail.com",
+      "provider": "Tuta (Tutanota)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "tutanota.com",
+      "provider": "Tuta (Tutanota)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "tutanota.de",
+      "provider": "Tuta (Tutanota)",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "twc.com",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "ukr.net",
+      "provider": "UKR.NET",
+      "region": "Ukraine",
+      "kind": "webmail"
+    },
+    {
+      "domain": "uol.com.br",
+      "provider": "UOL and BOL",
+      "region": "Brazil",
+      "kind": "webmail"
+    },
+    {
+      "domain": "upcmail.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "usa.com",
+      "provider": "mail.com",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "verizon.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "videotron.ca",
+      "provider": "Canadian internet providers",
+      "region": "Canada",
+      "kind": "isp"
+    },
+    {
+      "domain": "virgilio.it",
+      "provider": "Libero and Virgilio",
+      "region": "Italy",
+      "kind": "webmail"
+    },
+    {
+      "domain": "virgin.net",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "virginmedia.com",
+      "provider": "UK internet providers",
+      "region": "United Kingdom",
+      "kind": "isp"
+    },
+    {
+      "domain": "vodafonemail.de",
+      "provider": "German internet providers",
+      "region": "Germany",
+      "kind": "isp"
+    },
+    {
+      "domain": "vp.pl",
+      "provider": "Onet",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "walla.co.il",
+      "provider": "Walla!",
+      "region": "Israel",
+      "kind": "webmail"
+    },
+    {
+      "domain": "walla.com",
+      "provider": "Walla!",
+      "region": "Israel",
+      "kind": "webmail"
+    },
+    {
+      "domain": "wanadoo.fr",
+      "provider": "French internet providers",
+      "region": "France",
+      "kind": "isp"
+    },
+    {
+      "domain": "wans.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "web.de",
+      "provider": "WEB.DE",
+      "region": "Germany",
+      "kind": "webmail"
+    },
+    {
+      "domain": "westnet.com.au",
+      "provider": "Australian internet providers",
+      "region": "Australia",
+      "kind": "isp"
+    },
+    {
+      "domain": "windstream.net",
+      "provider": "US internet providers",
+      "region": "United States",
+      "kind": "isp"
+    },
+    {
+      "domain": "wp.pl",
+      "provider": "WP and o2",
+      "region": "Poland",
+      "kind": "webmail"
+    },
+    {
+      "domain": "xs4all.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "xtra.co.nz",
+      "provider": "New Zealand internet providers",
+      "region": "New Zealand",
+      "kind": "isp"
+    },
+    {
+      "domain": "ya.ru",
+      "provider": "Yandex Mail",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.ca",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.co.in",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.co.jp",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.co.uk",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.com",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.com.ar",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.com.au",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.com.br",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.com.hk",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.com.mx",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.com.sg",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.com.tw",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.de",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.es",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.fr",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.gr",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.ie",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.in",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yahoo.it",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yandex.by",
+      "provider": "Yandex Mail",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yandex.com",
+      "provider": "Yandex Mail",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yandex.kz",
+      "provider": "Yandex Mail",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yandex.ru",
+      "provider": "Yandex Mail",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yandex.ua",
+      "provider": "Yandex Mail",
+      "region": "Russia and CIS",
+      "kind": "webmail"
+    },
+    {
+      "domain": "yeah.net",
+      "provider": "NetEase",
+      "region": "China",
+      "kind": "webmail"
+    },
+    {
+      "domain": "ymail.com",
+      "provider": "Yahoo Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "ziggo.nl",
+      "provider": "Dutch internet providers",
+      "region": "Netherlands",
+      "kind": "isp"
+    },
+    {
+      "domain": "zoho.com",
+      "provider": "Zoho Mail",
+      "region": "Global",
+      "kind": "webmail"
+    },
+    {
+      "domain": "zohomail.com",
+      "provider": "Zoho Mail",
+      "region": "Global",
+      "kind": "webmail"
+    }
+  ]
+}
